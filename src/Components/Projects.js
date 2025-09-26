@@ -2,7 +2,7 @@ import React, { useState } from "react";
 
 function Projects() {
   const myProjects = [
-    { name: "Restaurant Website", link: "https://resturant-project-three.vercel.app/" },
+    { name: "Hotel Website", link: "https://resturant-project-three.vercel.app/" },
     { name: "Portfolio Website (React)", link: "#" },
     { name: "E-commerce Website", link: "#" },
     { name: "Blog Platform", link: "#" },
